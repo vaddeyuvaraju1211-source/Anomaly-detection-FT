@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw & processed datasets (large files should not be committed to Git)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# Trained models & local SQLite database
+models/*.joblib
+models/*.pkl
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports & temporary outputs
+reports/*.csv
+reports/figures/*.png
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
